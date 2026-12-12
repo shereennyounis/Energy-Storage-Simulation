@@ -19,10 +19,9 @@ Energy-Storage-Simulation/
 ├── app.py                  # Main Streamlit entry point
 ├── config.py               # EnergyConfig dataclass & input validation
 ├── energyModels.py         # Solar generation, demand profile, & random generators
-├── hourly_step.py          # Single-hour energy flow & battery dispatch logic
-├── inventory_review.py     # Periodic review policy (N, M) & grid order fulfillment
+├── HoursSimulation.py      # Single-hour energy flow & battery dispatch logic
+├── Inventory.py            # Periodic review policy (N, M) & grid order fulfillment
 ├── Simulation.py           # Main simulation orchestrator, cost summary, & validation
 ├── UI.py                   # Results dashboard, charts, cost table, & CSV export
-├── ui_styles.py            # Custom CSS styling, header, & input forms
-├── ui_details.py           # Process tables & step-by-step daily calculation inspector
-└── requirements.txt        # Project dependencies
+├── Ui_Style.py             # Custom CSS styling, header, & input forms
+└── Ui_details.py           # Process tables & step-by-step daily calculation inspector
