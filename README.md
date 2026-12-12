@@ -25,3 +25,21 @@ Energy-Storage-Simulation/
 ├── UI.py                   # Results dashboard, charts, cost table, & CSV export
 ├── Ui_Style.py             # Custom CSS styling, header, & input forms
 └── Ui_details.py           # Process tables & step-by-step daily calculation inspector
+
+
+⚙️ Key FeaturesHourly Energy Dispatch:
+Prioritizes direct solar supply to meet demand, stores surplus solar energy in the battery (accounting for charging efficiency), discharges the battery down to its minimum reserve, and relies on grid backup for any remaining deficit.
+Stochastic Demand & Lead Time: Simulates daily demand variations across 5 demand levels and stochastic grid order delivery lead times (1–3 days).
+Periodic Review Inventory Control: Evaluates energy position every $N$ days and places grid replenishment orders to restore energy up to target level $M$.
+Comprehensive Cost Analysis: Tracks ordering, delivery, grid energy, battery holding, and solar waste costs.
+Interactive Dashboard & Export: Includes real-time charts, a day-by-day calculation inspector, automated model validation checks, and CSV export.
+
+🚀 Getting Started
+Clone the Repository:
+git clone [https://github.com/shereennyounis/Energy-Storage-Simulation.git](https://github.com/shereennyounis/Energy-Storage-Simulation.git) cd Energy-Storage-Simulation
+
+Install Dependencies:
+pip install streamlit pandas
+
+Run the Application:
+python -m streamlit run app.py
